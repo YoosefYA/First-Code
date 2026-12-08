@@ -1,0 +1,2 @@
+Application Started.
+User 'admin' logged in

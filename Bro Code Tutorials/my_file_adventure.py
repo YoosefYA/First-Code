@@ -1,6 +1,6 @@
-file = open("Bro Code Tutorials/my_file.txt", 'r')#'r' here is to open it in reading mode
 
 try:
+    file = open("Bro Code Tutorials/my_file.txt", 'r')#'r' here is to open it in reading mode
     #Read the whole file
     content = file.read()
     print("Whole file contents:\n",content)
